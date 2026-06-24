@@ -1,6 +1,6 @@
 # Movie Recommendation System
 
-A Machine Learning project that recommends movies based on genre similarity using Content-Based Filtering.
+A AI project that recommends movies based on genre similarity using Content-Based Filtering.
 
 ## Features
 
